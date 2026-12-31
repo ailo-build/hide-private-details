@@ -1,0 +1,454 @@
+{
+  "title": {
+    "es": "Tapa tus datos antes de compartir",
+    "en": "Hide private details before you share"
+  },
+  "stage": {
+    "es": "Tapa lo que no quieres mostrar",
+    "en": "Cover what you don't want to show"
+  },
+  "stage.private": {
+    "es": "Sale una copia nueva donde lo tapado ya no está. Tu archivo no se sube ni se guarda.",
+    "en": "You get a new copy where the covered parts are gone. Your file isn't uploaded or stored."
+  },
+  "open": {
+    "es": "Abrir PDF o foto",
+    "en": "Open PDF or photo"
+  },
+  "take": {
+    "es": "Tomar una foto",
+    "en": "Take a photo"
+  },
+  "example": {
+    "es": "Probar con un ejemplo",
+    "en": "Try an example"
+  },
+  "back": {
+    "es": "Salir",
+    "en": "Leave"
+  },
+  "more": {
+    "es": "Agregar otro archivo",
+    "en": "Add another file"
+  },
+  "undo": {
+    "es": "Deshacer",
+    "en": "Undo"
+  },
+  "redo": {
+    "es": "Rehacer",
+    "en": "Redo"
+  },
+  "ok": {
+    "es": "Listo",
+    "en": "Done"
+  },
+  "close": {
+    "es": "Cerrar",
+    "en": "Close"
+  },
+  "page": {
+    "es": "Página {n} de {m}",
+    "en": "Page {n} of {m}"
+  },
+  "page.short": {
+    "es": "Página {n}",
+    "en": "Page {n}"
+  },
+  "page.prev": {
+    "es": "Página anterior",
+    "en": "Previous page"
+  },
+  "page.next": {
+    "es": "Página siguiente",
+    "en": "Next page"
+  },
+  "zoom.in": {
+    "es": "Acercar",
+    "en": "Zoom in"
+  },
+  "zoom.out": {
+    "es": "Alejar",
+    "en": "Zoom out"
+  },
+  "tools": {
+    "es": "Qué hacer",
+    "en": "What to do"
+  },
+  "tab.cover": {
+    "es": "Tapar",
+    "en": "Cover"
+  },
+  "tab.move": {
+    "es": "Mover",
+    "en": "Move"
+  },
+  "tab.find": {
+    "es": "Buscar",
+    "en": "Find"
+  },
+  "hint.cover": {
+    "es": "Arrastra sobre lo que quieres tapar. Con dos dedos mueves la página.",
+    "en": "Drag over what you want to cover. Two fingers move the page."
+  },
+  "hint.cover.mouse": {
+    "es": "Arrastra sobre lo que quieres tapar, o haz clic en una palabra.",
+    "en": "Drag over what you want to cover, or click a word."
+  },
+  "hint.move": {
+    "es": "Arrastra para mover la página. Acerca con dos dedos.",
+    "en": "Drag to move the page. Pinch to zoom."
+  },
+  "keys": {
+    "es": "Enter pone una caja negra. Las flechas la mueven, con Shift le cambian el tamaño y Suprimir la quita.",
+    "en": "Enter adds a black box. Arrow keys move it, with Shift they resize it, and Delete removes it."
+  },
+  "box": {
+    "es": "Caja negra {n}, página {p}",
+    "en": "Black box {n}, page {p}"
+  },
+  "box.remove": {
+    "es": "Quitar",
+    "en": "Remove"
+  },
+  "tap.none": {
+    "es": "Ahí no hay una palabra. Arrastra para tapar.",
+    "en": "There's no word there. Drag to cover."
+  },
+  "tap.photo": {
+    "es": "Esta página es una imagen. Arrastra sobre lo que quieres tapar.",
+    "en": "This page is a picture. Drag over what you want to cover."
+  },
+  "find.label": {
+    "es": "Nombre, número, correo…",
+    "en": "Name, number, email…"
+  },
+  "find.go": {
+    "es": "Buscar",
+    "en": "Find"
+  },
+  "reading": {
+    "es": "Leyendo la página {a} de {b}…",
+    "en": "Reading page {a} of {b}…"
+  },
+  "place": {
+    "es": "1 lugar",
+    "en": "1 place"
+  },
+  "places": {
+    "es": "{n} lugares",
+    "en": "{n} places"
+  },
+  "none": {
+    "es": "No encontramos «{x}».",
+    "en": "We didn't find \"{x}\"."
+  },
+  "none.tip": {
+    "es": "Prueba con una parte, o tápalo a mano si es una imagen.",
+    "en": "Try part of it, or cover it by hand if it's a picture."
+  },
+  "blind.one": {
+    "es": "La página {n} es una imagen: no podemos buscar ahí. Revísala y tapa a mano.",
+    "en": "Page {n} is a picture, so we can't search it. Check it and cover by hand."
+  },
+  "blind": {
+    "es": "Las páginas {x} son imágenes: no podemos buscar ahí. Revísalas y tapa a mano.",
+    "en": "Pages {x} are pictures, so we can't search them. Check them and cover by hand."
+  },
+  "blind.all": {
+    "es": "Es una imagen: no podemos buscar palabras. Tapa a mano.",
+    "en": "This is a picture, so we can't search for words. Cover by hand."
+  },
+  "cover": {
+    "es": "Tapar",
+    "en": "Cover"
+  },
+  "cover.this": {
+    "es": "Tapar {x}",
+    "en": "Cover {x}"
+  },
+  "cover.one": {
+    "es": "Tapar 1",
+    "en": "Cover 1"
+  },
+  "cover.n": {
+    "es": "Tapar {n}",
+    "en": "Cover {n}"
+  },
+  "done.covered": {
+    "es": "Tapado",
+    "en": "Covered"
+  },
+  "ideas": {
+    "es": "Quizá quieras tapar",
+    "en": "You may want to cover"
+  },
+  "ideas.none": {
+    "es": "No vimos correos, teléfonos ni números largos.",
+    "en": "We didn't see any emails, phone numbers or long numbers."
+  },
+  "ideas.careful": {
+    "es": "Puede que se nos haya escapado algo. Revisa cada página.",
+    "en": "We might have missed something. Check every page."
+  },
+  "kind.number": {
+    "es": "Número",
+    "en": "Number"
+  },
+  "kind.email": {
+    "es": "Correo",
+    "en": "Email"
+  },
+  "kind.phone": {
+    "es": "Teléfono",
+    "en": "Phone"
+  },
+  "kind.code": {
+    "es": "Código QR",
+    "en": "QR code"
+  },
+  "empty": {
+    "es": "Primero tapa algo.",
+    "en": "Cover something first."
+  },
+  "making.title": {
+    "es": "Haciendo tu copia",
+    "en": "Making your copy"
+  },
+  "making": {
+    "es": "Página {a} de {b}",
+    "en": "Page {a} of {b}"
+  },
+  "review": {
+    "es": "Antes de guardar",
+    "en": "Before you save"
+  },
+  "gone": {
+    "es": "Lo que tapaste ya no está en esta copia",
+    "en": "What you covered is no longer in this copy"
+  },
+  "gone.searched": {
+    "es": "Buscamos «{x}» y no apareció.",
+    "en": "We searched for \"{x}\" and found nothing."
+  },
+  "gone.boxes": {
+    "es": "Abrimos la copia y revisamos cada caja negra.",
+    "en": "We opened the copy and checked every black box."
+  },
+  "still": {
+    "es": "«{x}» todavía se ve en la página {n}.",
+    "en": "\"{x}\" can still be seen on page {n}."
+  },
+  "still.many": {
+    "es": "«{x}» todavía se ve en las páginas {n}.",
+    "en": "\"{x}\" can still be seen on pages {n}."
+  },
+  "still.cover": {
+    "es": "Taparlo también",
+    "en": "Cover it too"
+  },
+  "look": {
+    "es": "Revisa cada página. Lo que no tapaste sigue ahí.",
+    "en": "Look over each page. Anything you didn't cover is still there."
+  },
+  "look.one": {
+    "es": "Revísala bien. Lo que no tapaste sigue ahí.",
+    "en": "Look it over. Anything you didn't cover is still there."
+  },
+  "look.photo": {
+    "es": "Mira también el fondo.",
+    "en": "Check the background too."
+  },
+  "copy": {
+    "es": "Tu copia",
+    "en": "Your copy"
+  },
+  "copy.page": {
+    "es": "Copia, página {n} de {m}",
+    "en": "Copy, page {n} of {m}"
+  },
+  "format": {
+    "es": "Formato",
+    "en": "Format"
+  },
+  "image": {
+    "es": "Imagen",
+    "en": "Image"
+  },
+  "images": {
+    "es": "Imágenes",
+    "en": "Images"
+  },
+  "format.pdf": {
+    "es": "{w}. Las páginas son imágenes: su texto ya no se puede seleccionar.",
+    "en": "{w}. The pages are pictures, so their text can't be selected."
+  },
+  "format.jpg": {
+    "es": "{w}, en JPG.",
+    "en": "{w}, as a JPG."
+  },
+  "format.jpgs": {
+    "es": "{w}, un JPG por página.",
+    "en": "{w}, one JPG per page."
+  },
+  "save": {
+    "es": "Guardar la copia",
+    "en": "Save the copy"
+  },
+  "share": {
+    "es": "Compartir la copia",
+    "en": "Share the copy"
+  },
+  "again": {
+    "es": "Seguir tapando",
+    "en": "Keep covering"
+  },
+  "saved": {
+    "es": "Copia guardada.",
+    "en": "Copy saved."
+  },
+  "file.name": {
+    "es": "documento-tapado",
+    "en": "covered-document"
+  },
+  "leave": {
+    "es": "¿Salir sin guardar?",
+    "en": "Leave without saving?"
+  },
+  "leave.note": {
+    "es": "Aquí no se guarda nada: al salir se pierde lo que tapaste.",
+    "en": "Nothing is stored here. If you leave, you'll lose what you covered."
+  },
+  "leave.go": {
+    "es": "Salir",
+    "en": "Leave"
+  },
+  "leave.stay": {
+    "es": "Seguir tapando",
+    "en": "Keep covering"
+  },
+  "password": {
+    "es": "Este PDF tiene contraseña",
+    "en": "This PDF has a password"
+  },
+  "password.label": {
+    "es": "Contraseña",
+    "en": "Password"
+  },
+  "password.note": {
+    "es": "Solo se usa para abrirlo. No se guarda.",
+    "en": "It's only used to open it. It isn't stored."
+  },
+  "open.it": {
+    "es": "Abrir",
+    "en": "Open"
+  },
+  "privacy": {
+    "es": "Privacidad",
+    "en": "Privacy"
+  },
+  "privacy.site": {
+    "es": "Todo pasa en tu dispositivo. Tu archivo no se sube y no lo vemos.",
+    "en": "Everything happens on your device. Your file isn't uploaded and we don't see it."
+  },
+  "privacy.kept": {
+    "es": "No guardamos nada. Al cerrar la página, todo se borra de aquí. Tu archivo original no cambia.",
+    "en": "We don't store anything. Closing the page clears everything. Your original file doesn't change."
+  },
+  "error.DAMAGED": {
+    "es": "No pudimos abrir este archivo. Puede estar dañado.",
+    "en": "We couldn't open this file. It may be damaged."
+  },
+  "error.some": {
+    "es": "No pudimos abrir {n} archivos.",
+    "en": "We couldn't open {n} files."
+  },
+  "error.NET": {
+    "es": "No hay conexión. Revísala e inténtalo de nuevo.",
+    "en": "No connection. Check it and try again."
+  },
+  "error.BAD_PASSWORD": {
+    "es": "Esa contraseña no lo abre.",
+    "en": "That password doesn't open it."
+  },
+  "error.LONG": {
+    "es": "Son {n} páginas. Aquí puedes abrir hasta {most}.",
+    "en": "That's {n} pages. This tool takes up to {most}."
+  },
+  "error.LEAK": {
+    "es": "La copia no pasó la revisión en la página {n}, así que no la guardamos. Inténtalo de nuevo.",
+    "en": "The copy didn't pass our check on page {n}, so we didn't save it. Try again."
+  },
+  "error.MEMORY": {
+    "es": "No hay suficiente memoria. Cierra otras pestañas e inténtalo de nuevo.",
+    "en": "Not enough memory. Close other tabs and try again."
+  },
+  "error.SAVE": {
+    "es": "No pudimos hacer la copia. Cierra otras pestañas e inténtalo de nuevo.",
+    "en": "We couldn't make the copy. Close other tabs and try again."
+  },
+  "example.bank": {
+    "es": "Banco del Ejemplo",
+    "en": "Example Bank"
+  },
+  "example.title": {
+    "es": "Estado de cuenta, abril",
+    "en": "Statement, April"
+  },
+  "example.account": {
+    "es": "Cuenta",
+    "en": "Account"
+  },
+  "example.page": {
+    "es": "Hoja {n} de 2",
+    "en": "Sheet {n} of 2"
+  },
+  "example.name": {
+    "es": "Rosa Ejemplo",
+    "en": "Rosa Example"
+  },
+  "example.street": {
+    "es": "Calle Inventada 123",
+    "en": "123 Made-Up Street"
+  },
+  "example.phone": {
+    "es": "Tel.",
+    "en": "Phone"
+  },
+  "example.date": {
+    "es": "Fecha",
+    "en": "Date"
+  },
+  "example.what": {
+    "es": "Concepto",
+    "en": "Details"
+  },
+  "example.sum": {
+    "es": "Monto",
+    "en": "Amount"
+  },
+  "example.row.1": {
+    "es": "Supermercado",
+    "en": "Groceries"
+  },
+  "example.row.2": {
+    "es": "Depósito de nómina",
+    "en": "Payroll deposit"
+  },
+  "example.row.3": {
+    "es": "Gasolina",
+    "en": "Gas"
+  },
+  "example.row.4": {
+    "es": "Seguro del auto",
+    "en": "Car insurance"
+  },
+  "example.row.5": {
+    "es": "Farmacia",
+    "en": "Pharmacy"
+  },
+  "example.row.6": {
+    "es": "Depósito de nómina",
+    "en": "Payroll deposit"
+  }
+}

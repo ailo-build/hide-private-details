@@ -1,0 +1,130 @@
+/* La primera pantalla, las páginas con sus cajas negras, el panel que busca y la copia antes de guardarla. */
+.taller .x-puerta{flex:1;display:grid;place-content:center;justify-items:center;gap:22px;text-align:center;padding:8px 24px 32px}
+.taller .x-puerta h2{font-size:clamp(24px,5.2vw,32px);text-wrap:balance}
+.taller .x-puerta div > p{color:var(--soft);max-width:42ch;margin:8px auto 0;text-wrap:balance}
+.taller .x-papel{width:min(212px,52vw,25dvh);aspect-ratio:3/3.7;display:grid;align-content:space-evenly;padding:16px 20px;border-radius:12px;background:#fff;box-shadow:0 14px 40px rgb(0 0 0 / 45%);rotate:-2deg}
+.taller .x-papel hr{width:100%;margin:0;border:0;border-top:2px solid #dfe5ec}
+.taller .x-papel i{display:block;position:relative;width:var(--a);height:8px;border-radius:4px;background:#cdd6e0}
+.taller .x-papel .x-negro::after{content:"";position:absolute;inset:-5px -6px;background:#000;border-radius:2px;transform-origin:left;animation:x-tapa .6s var(--ease) calc(var(--n) * .55s + .2s) both}
+@keyframes x-tapa{from{transform:scaleX(0)}}
+.taller .x-dos{display:grid;gap:12px;width:min(300px,100%)}
+.taller .x-dos .t-btn{min-height:52px}
+.taller .x-otra{min-height:44px;padding:4px 12px;border:0;border-radius:10px;background:none;color:var(--accent);font-weight:550}
+.taller .x-otra:hover{background:var(--raise)}
+.taller.busy{cursor:progress}
+.taller.busy::before{content:"";position:fixed;z-index:70;left:0;top:0;height:3px;width:30%;background:var(--accent);animation:x-va 1s infinite ease-in-out}
+@keyframes x-va{from{translate:-100% 0}to{translate:340% 0}}
+.taller.over::after{content:"";position:fixed;inset:8px;z-index:65;border:3px dashed var(--accent);border-radius:20px;pointer-events:none}
+
+/* Con un documento abierto: las páginas arriba y, al alcance del pulgar, qué hace el dedo. */
+.taller .open{height:100dvh}
+.taller .open .barra{gap:2px}
+.taller .open .barra h1{min-width:0;padding-left:4px;outline-offset:0}
+.taller:has(.open) > .toast{top:calc(76px + env(safe-area-inset-top));bottom:auto}
+.taller .x-cuerpo{flex:1;min-height:0;display:flex;flex-direction:column}
+.taller .x-izq{flex:1;min-height:0;display:flex;flex-direction:column;position:relative}
+.taller .x-mesa{flex:1;min-height:0;overflow:auto;background:var(--bg-deep);overscroll-behavior:contain;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.taller .x-mesa[data-modo="cover"]{touch-action:none}
+.taller .x-mesa[data-modo="cover"] .x-hoja{cursor:crosshair}
+.taller .x-mesa[data-modo="move"]{touch-action:pan-x pan-y;cursor:grab}
+.taller .x-mesa.x-agarra{cursor:grabbing}
+.taller .x-hojas{width:max-content;min-width:100%;display:grid;justify-items:center;gap:14px;padding:12px 12px 72px}
+.taller .x-hoja{position:relative;display:block;width:var(--w);aspect-ratio:var(--r);background:#fff;box-shadow:0 4px 18px rgb(0 0 0 / 40%);outline-offset:3px}
+.taller .x-hoja canvas{display:block;width:100%;height:100%}
+.taller .x-hoja:not(.x-lista)::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#fff 35%,#eef2f6 50%,#fff 65%);background-size:300% 100%;animation:x-brilla 1.4s infinite linear}
+@keyframes x-brilla{from{background-position:100% 0}to{background-position:0 0}}
+.taller .x-tapas,.taller .x-marcas{position:absolute;inset:0}
+.taller .x-marcas{pointer-events:none}
+.taller .x-marcas i{position:absolute;border:2px dashed #b45309;background:rgb(255 190 60 / 28%);margin:-2px;box-sizing:content-box}
+.taller .x-marcas i:not(.on){border-color:#7c8896;background:none}
+.taller .x-tapa{position:absolute;background:#000;cursor:move;outline-offset:2px}
+.taller .x-mesa[data-modo="move"] .x-tapa{pointer-events:none}
+.taller .x-tapa.on{z-index:2;outline:2px solid var(--accent);outline-offset:1px}
+.taller .x-esq{position:absolute;width:44px;height:44px;display:grid;place-items:center}
+.taller .x-esq::before{content:"";width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid #0a6cc4;box-shadow:0 1px 5px rgb(0 0 0 / 45%)}
+.taller .x-nw{right:calc(100% - 14px);bottom:calc(100% - 14px);cursor:nwse-resize}
+.taller .x-ne{left:calc(100% - 14px);bottom:calc(100% - 14px);cursor:nesw-resize}
+.taller .x-sw{right:calc(100% - 14px);top:calc(100% - 14px);cursor:nesw-resize}
+.taller .x-se{left:calc(100% - 14px);top:calc(100% - 14px);cursor:nwse-resize}
+.taller .x-esq::before{position:absolute}
+.taller .x-nw::before{right:7px;bottom:7px}.taller .x-ne::before{left:7px;bottom:7px}.taller .x-sw::before{right:7px;top:7px}.taller .x-se::before{left:7px;top:7px}
+.taller .x-tapa .x-quita{position:absolute;left:50%;top:calc(100% + 26px);translate:-50% 0;background:var(--panel);color:var(--ink);box-shadow:var(--shade)}
+.taller .x-tapa .x-quita.x-arriba{top:auto;bottom:calc(100% + 26px)}
+.taller .x-flota{position:absolute;z-index:3;right:10px;bottom:10px;display:flex;border-radius:14px;background:rgb(10 19 29 / 82%)}
+.taller .x-flota:empty{display:none}
+.taller .x-flota .ico{color:var(--ink)}
+.taller .x-der{flex:none;border-top:1px solid var(--line-soft);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+.taller .x-pista{padding:10px 16px 2px;text-align:center;color:var(--soft);font-size:14px;text-wrap:balance}
+.taller .x-pie{display:flex;gap:10px;align-items:center;padding:6px 12px 10px}
+.taller .x-fichas{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.taller .x-fichas button{display:grid;justify-items:center;gap:2px;min-height:52px;padding:4px 2px;border:0;border-radius:12px;background:none;color:var(--soft);font-size:13px;font-weight:550}
+.taller .x-fichas button:hover{background:var(--raise)}
+.taller .x-fichas [aria-pressed="true"]{color:var(--accent);background:var(--glow)}
+.taller .x-listo{min-height:52px;padding-inline:20px}
+.taller .x-tuya{display:none}
+
+/* Buscar. */
+.taller .x-hallar{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:10px;padding:12px 12px 0}
+.taller .x-busca{display:flex;gap:8px}
+.taller .x-busca input{flex:1;min-width:0;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);font-size:16px}
+.taller .x-lista-sitios{display:grid;grid-template-columns:minmax(0,1fr);align-content:start;gap:8px;overflow:auto;max-height:34dvh;overscroll-behavior:contain;padding:2px}
+.taller .x-lista-sitios h2{font-size:14px;color:var(--soft);font-weight:600}
+.taller .x-lista-sitios ul{list-style:none;margin:0;padding:0;display:grid}
+.taller .x-lista-sitios li{border-top:1px solid var(--line-soft)}
+.taller .x-lista-sitios li:first-child{border-top:0}
+.taller .x-cuantos{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--bg);font-weight:600}
+.taller .x-idea{display:flex;align-items:center;gap:8px;min-height:56px}
+.taller .x-ver{flex:1;min-width:0;min-height:52px;display:grid;align-content:center;text-align:left;border:0;border-radius:10px;background:none;padding:4px 6px}
+.taller .x-ver:hover{background:var(--raise)}
+.taller .x-ver b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.taller :is(.x-ver,.x-lista-sitios label) small{color:var(--soft);font-size:13px}
+.taller .x-lista-sitios label{padding:6px 2px}
+.taller .x-lista-sitios label span{min-width:0;display:grid}
+.taller .x-lista-sitios label .x-frase{display:block;color:var(--soft);font-size:15px;overflow-wrap:anywhere}
+.taller .x-frase b{color:var(--ink);font-weight:650}
+.taller .x-lista-sitios input:disabled{opacity:.5}
+.taller .x-ya{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 8px;color:var(--good);font-size:14px;font-weight:550}
+.taller .x-ojo{display:flex;gap:8px;align-items:center;color:var(--warm)}
+
+/* La copia, antes de guardarla. */
+.taller .x-hace{display:grid;gap:12px}
+.taller .x-raya{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.taller .x-raya i{display:block;height:100%;width:var(--p,4%);border-radius:3px;background:var(--accent);transition:width .25s}
+.taller .x-repaso .x-hojas{--w:min(100cqw - 24px,620px);width:100%}
+.taller .x-repaso .x-mesa{container-type:inline-size}
+.taller .x-repaso .x-hoja::before{display:none}
+@media (max-width:899px) and (min-height:521px){.taller .x-repaso .x-izq{flex:1 0 38dvh}.taller .x-repaso .x-der{flex:0 1 auto;min-height:0;overflow:auto}}
+@media (max-width:899px) and (min-height:641px){.taller .x-repaso .x-saca{position:sticky;bottom:0;background:var(--bg)}}
+.taller .x-dice{display:grid;gap:10px;padding:14px 16px 4px}
+.taller .x-bien{display:flex;gap:10px}
+.taller .x-bien > svg{color:var(--good);margin-top:1px}
+.taller .x-bien.x-falta > svg{color:var(--warm)}
+.taller .x-bien h2{font-size:17px}
+.taller .x-bien p{color:var(--soft);overflow-wrap:anywhere}
+.taller .x-mira{display:flex;gap:10px;font-weight:550;font-size:15px}
+.taller .x-ojo-caja{display:grid;gap:10px;justify-items:start;padding:12px;border:1px solid var(--warm);border-radius:14px;color:var(--warm);font-size:15px;overflow-wrap:anywhere}
+.taller .x-saca{display:grid;gap:8px;padding:8px 16px 12px}
+.taller .x-botones{display:flex;flex-wrap:wrap;gap:8px}
+.taller .x-botones .main{flex:1 1 auto;min-height:52px;white-space:nowrap}
+.taller .x-botones > .t-btn:not(.main){flex:1 1 auto;padding-inline:10px;white-space:nowrap}
+.taller .x-baja{border:1px solid var(--line);width:52px;height:52px}
+
+/* En el teléfono la barra es del documento: tuya, guardar y privacidad siguen en la primera pantalla. */
+@media (max-width:640px){.taller .open .barra :is(.tuya-boton,[data-guardar],.x-mas ~ .ico){display:none}.taller .x-lupa{display:none!important}
+.taller .open[data-tab="find"] .x-pista{display:none}.taller .open[data-at="work"]:not([data-tab="find"]) .x-hallar{display:none}}
+@media (min-width:641px) and (max-width:899px){.taller .open[data-tab="find"] .x-pista{display:none}.taller .open[data-at="work"]:not([data-tab="find"]) .x-hallar{display:none}}
+/* En pantallas anchas o acostadas, los controles van a un lado y buscar está siempre a la vista. */
+@media (min-width:900px),(max-height:520px) and (min-width:560px){
+.taller .x-cuerpo{flex-direction:row}
+.taller .x-izq{min-width:0}
+.taller .x-der{width:min(380px,44vw);display:flex;flex-direction:column;border-top:0;border-left:1px solid var(--line-soft);padding:14px 6px;overflow:auto}
+.taller .x-pie{order:-1;flex-wrap:wrap;padding-bottom:4px}
+.taller .x-pista{text-align:left}
+.taller .x-lista-sitios{max-height:none;overflow:visible}
+.taller .x-papel{width:min(220px,30dvh)}
+}
+@media (min-width:900px){
+.taller .x-fichas{grid-template-columns:repeat(2,minmax(0,1fr))}.taller .x-fichas [data-id="find"]{display:none}
+.taller .x-tuya{display:block;margin-top:auto;padding:12px}
+.taller .open[data-at="work"] .x-hallar{margin-top:14px;padding-top:16px;border-top:1px solid var(--line-soft)}
+}
